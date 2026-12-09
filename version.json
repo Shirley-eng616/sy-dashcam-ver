@@ -1,15 +1,15 @@
 {
-  "versionCode": 115,
-  "versionName": "8.3.15",
+  "versionCode": 116,
+  "versionName": "8.3.16",
   "publishedAt": "2026-12-09",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.15-b115.apk",
-  "apkSha256": "7d967fef15288a1c6dcffb6733699d7b9dfee5c7fe2b814e07d678bead6737e2",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.16-b116.apk",
+  "apkSha256": "54e1e6e28dd5c562e4a470633bc54ef5e190e712f7018f3fc355e79bc3ef3a13",
   "changelog": [
-    "快捷问法/输入框发送改为助手页原地AI回复(askLocal真调DeepSeekClient)，不再绕过密码跳原生页",
-    "密码通过后进入玻璃柔光配置页(与助手页同款主题)，不再进深色原生机械页",
-    "说明框ⓘ改主题内玻璃浮层，文案更新；顶部补安全区避开状态栏",
-    "真机验证不跳页/密码进玻璃页/ⓘ玻璃浮层；正式签名v2+v3可覆盖安装"
+    "Shirley AI大脑页接入(豆包设计整页)+全部假数据真值化:1284帧/18.6km/98%96%82%/假ANS全部清零",
+    "SyBridge新增getBrainData读真值:里程时长均速(GPS轨迹)/记忆条数/知识库条数/片段数/Key连接状态,无数据显示--或空态不造假",
+    "大脑问答改走askLocal真调模型(与助手页同一真链路),无Key显示诚实提示;洞察区接真值摘要",
+    "真机验证:首页入口进大脑页/动画/指标空态真值/洞察空态诚实/快捷问题出无Key真提示;签名v2+v3可覆盖安装"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

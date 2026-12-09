@@ -1,15 +1,15 @@
 {
-  "versionCode": 114,
-  "versionName": "8.3.14",
+  "versionCode": 115,
+  "versionName": "8.3.15",
   "publishedAt": "2026-12-09",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.14-b114.apk",
-  "apkSha256": "52073f547321ef1ca646a84581acdc20687cb8803a0516f1fa2386f0f0158f46",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.15-b115.apk",
+  "apkSha256": "7d967fef15288a1c6dcffb6733699d7b9dfee5c7fe2b814e07d678bead6737e2",
   "changelog": [
-    "助手页右上时钟改控件按钮，输密码888888后进入原生AiAssistantActivity深色配置页（原聊天页将改作他用）",
-    "设定人设「爱好」下新增长期记忆输入框，真接入AgentDb长期记忆库，真存真读、清空即删除（非摆设）",
-    "APP图标保持紫粉渐变圆角方块+白色Times粗斜体ST，去掉星空元素",
-    "真机验证密码入口进原生页、长期记忆保存后重开读回、Logo无星空；正式签名v2+v3可覆盖安装"
+    "快捷问法/输入框发送改为助手页原地AI回复(askLocal真调DeepSeekClient)，不再绕过密码跳原生页",
+    "密码通过后进入玻璃柔光配置页(与助手页同款主题)，不再进深色原生机械页",
+    "说明框ⓘ改主题内玻璃浮层，文案更新；顶部补安全区避开状态栏",
+    "真机验证不跳页/密码进玻璃页/ⓘ玻璃浮层；正式签名v2+v3可覆盖安装"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

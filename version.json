@@ -1,14 +1,14 @@
 {
-  "versionCode": 110,
-  "versionName": "8.3.10",
+  "versionCode": 111,
+  "versionName": "8.3.11",
   "publishedAt": "2026-12-09",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.10-b110.apk",
-  "apkSha256": "fa2d6a19c7ca92b2f1c842336ca9a57216bf2f27bcfd659e93c25f3391f1b59b",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.11-b111.apk",
+  "apkSha256": "3cb2481d0013dea932d81e89c53e3d6a2f7cff9ed4c5aa8c79fdcaccb66b90ca",
   "changelog": [
-    "Sy整站横屏真布局：左侧竖排导航+内容区右移铺满、去假状态栏、顶部安全区",
-    "版本检查改读本专用公开仓，不再误读GD460Probe项目版本",
-    "我的车辆/固件版本改主题内浮层，修复系统弹窗不显示"
+    "版本检查改读Sy专用公开仓sy-dashcam-ver，不再误读GD460Probe项目0.96.0",
+    "我的车辆/固件版本改主题内玻璃柔光浮层，修复系统prompt/confirm不弹，固件浮层带下载更新按钮",
+    "真机验证车牌浮层弹出、固件读到b110显示已是最新、模拟b999更新浮层+下载按钮齐全后还原；正式签名v1+v2+v3可覆盖安装"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

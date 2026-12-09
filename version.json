@@ -1,15 +1,15 @@
 {
-  "versionCode": 116,
-  "versionName": "8.3.16",
+  "versionCode": 117,
+  "versionName": "8.3.17",
   "publishedAt": "2026-12-09",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.16-b116.apk",
-  "apkSha256": "54e1e6e28dd5c562e4a470633bc54ef5e190e712f7018f3fc355e79bc3ef3a13",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.17-b117.apk",
+  "apkSha256": "524bdde3d0c25ce9fb73551a972cff75a6c467d3c0d351e846d9ca62ac8cbd8c",
   "changelog": [
-    "Shirley AI大脑页接入(豆包设计整页)+全部假数据真值化:1284帧/18.6km/98%96%82%/假ANS全部清零",
-    "SyBridge新增getBrainData读真值:里程时长均速(GPS轨迹)/记忆条数/知识库条数/片段数/Key连接状态,无数据显示--或空态不造假",
-    "大脑问答改走askLocal真调模型(与助手页同一真链路),无Key显示诚实提示;洞察区接真值摘要",
-    "真机验证:首页入口进大脑页/动画/指标空态真值/洞察空态诚实/快捷问题出无Key真提示;签名v2+v3可覆盖安装"
+    "行程轨迹真值化(getTrack补真实毫秒时间戳):时长/均速按真时间算,无时间戳显示--不按点数伪造",
+    "豆包框架保留假数据清零:GPS12星→真定位点数/前路2K→真分辨率/假日期→诚实提示/setTxt字面<s>km</s>修复",
+    "速度曲线max自适应真最高速;地图无轨迹空态诚实文案;助手页假车机状态同样改真值",
+    "自检4组变异全真抓;Node验40分钟真轨迹得40min(豆包旧算法同数据2180km/h伪造);真机空态验证"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

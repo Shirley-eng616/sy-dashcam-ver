@@ -1,14 +1,15 @@
 {
-  "versionCode": 110,
-  "versionName": "8.3.10",
+  "versionCode": 114,
+  "versionName": "8.3.14",
   "publishedAt": "2026-12-09",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.10-b110.apk",
-  "apkSha256": "fa2d6a19c7ca92b2f1c842336ca9a57216bf2f27bcfd659e93c25f3391f1b59b",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/pengcheng-dashcam-v8.3.14-b114.apk",
+  "apkSha256": "52073f547321ef1ca646a84581acdc20687cb8803a0516f1fa2386f0f0158f46",
   "changelog": [
-    "Sy整站横屏真布局：左侧竖排导航+内容区右移铺满、去假状态栏、顶部安全区",
-    "版本检查改读本专用公开仓，不再误读GD460Probe项目版本",
-    "我的车辆/固件版本改主题内浮层，修复系统弹窗不显示"
+    "助手页右上时钟改控件按钮，输密码888888后进入原生AiAssistantActivity深色配置页（原聊天页将改作他用）",
+    "设定人设「爱好」下新增长期记忆输入框，真接入AgentDb长期记忆库，真存真读、清空即删除（非摆设）",
+    "APP图标保持紫粉渐变圆角方块+白色Times粗斜体ST，去掉星空元素",
+    "真机验证密码入口进原生页、长期记忆保存后重开读回、Logo无星空；正式签名v2+v3可覆盖安装"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

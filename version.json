@@ -1,15 +1,14 @@
 {
-  "versionCode": 116,
-  "versionName": "8.3.16",
-  "publishedAt": "2026-12-10",
+  "versionCode": 141,
+  "versionName": "8.3.41",
+  "publishedAt": "2026-12-11",
   "minVersionCode": 1,
-  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/sy-rec48.apk",
-  "apkSha256": "a5d39cbe604eb8abcfd516359507a90ab903348f7b9c1681998cdc270e604dfd",
+  "apkUrl": "https://raw.githubusercontent.com/Shirley-eng616/sy-dashcam-ver/main/apk/sy-rec86.apk",
+  "apkSha256": "46fde64e0dc37cec12c367e2ce5e770e83c58bd8ce97cce0f6d47177fb90e618",
   "changelog": [
-    "Sy行程助手rec48:未知物体认三次学会阈值按真机帧校正1.0->2.0(同物RMS 1.03~1.62/异物5.59~7.18,2.0有2.8倍余量)",
-    "新增标签同义词归一化(锥桶/交通锥/雪糕筒等三组),只用于聚类分桶,展示仍用模型原文;换模型不再知识清零",
-    "行为自检check_unk_behavior.js入仓8/8、静态check_unk_verify.py 15条+变异;豆包复验四条成立",
-    "本次为Sy独立App,与鹏程行车记录仪不同产品;versionCode116仅用于修正旧清单118误报(原指向鹏程b118会诱导覆盖)"
+    "修复云端备份『测试备份』反复报 HTTP 422（sha wasn't supplied）：PUT 遇到 422 时先 GET 取文件当前 sha，回填后重试一次；同秒重传同名记录同样受益",
+    "真机验证：8.3.41(b141) 装机后点测试备份 → 『测试成功：仓通了』，memory/_probe.json 产生新提交 45c21aa（2026-12-11 04:53:59）",
+    "交付规范落地：包统一命名 Sy行程助手-v8.3.41-rec86-云备份sha修复-20261211.apk，归档到 备份\\ 并写 最新包.txt（含 SHA256/版本/装机时间）"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

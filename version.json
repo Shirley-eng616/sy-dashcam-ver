@@ -1,15 +1,15 @@
 {
-    "versionCode":  207,
+    "versionCode":  208,
     "versionName":  "8.3.99",
     "publishedAt":  "2026-12-11",
     "minVersionCode":  1,
-    "apkUrl":  "https://github.com/Shirley-eng616/sy-dashcam-ver/releases/download/v8.3.99-rec146/app-rec146.apk",
-    "apkSha256":  "4963896548DD7366C39464D2196189C30ACA81EDAB9CD9E5BC106E77145D5050",
+    "apkUrl":  "https://github.com/Shirley-eng616/sy-dashcam-ver/releases/download/v8.3.99-rec147/app-rec147.apk",
+    "apkSha256":  "88A990E9091F00D35E27D9A3B84E43FC933734DB2B8A34374C2007825465482A",
     "changelog":  [
-                      "立体交叉环:两环60s平面自转⇄土星交叉环切换,球88点骨架零改",
-                      "三库挂球:知识/记忆/数据三库真数据挂节点按库分色",
-                      "紫点监控覆盖三库异常红闪定位",
-                      "三库备份恢复端到端闭环"
+                      "健康恢复:清sy_forceCanvas死锁走正常MediaRecorder vp8路径",
+                      "watchdog改30s内存冷却不再永久写localStorage",
+                      "canvas兜底drawImage降频66to100ms",
+                      "核心修复真机验证通过,启动期卡顿为遗留"
                   ],
     "note":  "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

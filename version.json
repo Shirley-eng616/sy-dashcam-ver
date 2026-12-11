@@ -1,15 +1,15 @@
 {
-  "versionCode": 152,
-  "versionName": "8.3.52",
+  "versionCode": 153,
+  "versionName": "8.3.53",
   "publishedAt": "2026-12-11",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/Shirley-eng616/sy-dashcam-ver/releases/download/v8.3.52-rec94/app-rec94.apk",
-  "apkSha256": "1b9b4e5dd8f01c3caaee03d37d74be3076745e01d7ca5502b4db0443e2e9d0a5",
+  "apkUrl": "https://github.com/Shirley-eng616/sy-dashcam-ver/releases/download/v8.3.53-rec95/app-rec95.apk",
+  "apkSha256": "8365a3dec1a78217ca27ada63bcdf9c9da4e3253dc7f3d8229ad33e91efdd47f",
   "changelog": [
-    "厂商预设里的「可灵」换成「自定义」：可灵只做视频生成、本App用不到，这一格改为接第三方 OpenAI 兼容中转站（如 https://api.qnaigc.com）",
-    "接口地址三种填法都收：只填域名、填到 /v1、或填完整 /chat/completions，保存时自动补全成 /v1/chat/completions，补完会回填到输入框",
-    "「测试连接」「获取模型」「保存」三处统一走地址归一化；保存时标签自动取域名（如 api.qnaigc.com），不再一律显示「自定义模型」",
-    "智谱等原有厂商地址已含 /chat/completions，归一化原样返回，不受影响"
+    "自定义中转站：「获取模型」不再要求先「测试连接」成功——原来会死锁（没有模型名测不通，不测通又拉不到模型列表）",
+    "拉列表双通道：原生失败时 App 自己直连 {base}/v1/models 兜底（七牛该接口公开、放行 null origin）",
+    "模型名不存在（HTTP 400 Model does not exist）时，直接提示「先点获取模型从列表里选，别手打」",
+    "「自定义」里地址与模型名输入框给了真示例（https://api.qnaigc.com、deepseek/deepseek-v3.2-251201）"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }

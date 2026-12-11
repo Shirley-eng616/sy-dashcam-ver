@@ -1,15 +1,12 @@
 {
-  "versionCode": 153,
-  "versionName": "8.3.53",
+  "versionCode": 156,
+  "versionName": "8.3.56",
   "publishedAt": "2026-12-11",
   "minVersionCode": 1,
-  "apkUrl": "https://github.com/Shirley-eng616/sy-dashcam-ver/releases/download/v8.3.53-rec95/app-rec95.apk",
-  "apkSha256": "8365a3dec1a78217ca27ada63bcdf9c9da4e3253dc7f3d8229ad33e91efdd47f",
+  "apkUrl": "https://github.com/Shirley-eng616/sy-dashcam-ver/releases/download/v8.3.56-rec98/app-rec98.apk",
+  "apkSha256": "8C19B598A51F732A1600E7FA7925BB3D73D3080A4D8A840C862A2DADC9FFDA9B",
   "changelog": [
-    "自定义中转站：「获取模型」不再要求先「测试连接」成功——原来会死锁（没有模型名测不通，不测通又拉不到模型列表）",
-    "拉列表双通道：原生失败时 App 自己直连 {base}/v1/models 兜底（七牛该接口公开、放行 null origin）",
-    "模型名不存在（HTTP 400 Model does not exist）时，直接提示「先点获取模型从列表里选，别手打」",
-    "「自定义」里地址与模型名输入框给了真示例（https://api.qnaigc.com、deepseek/deepseek-v3.2-251201）"
+    "识物大类判据收紧-行车模式带大类"
   ],
   "note": "本文件只含版本信息与APK地址，不含源码、密钥或任何敏感数据；仓库公开仅供App检查更新与下载。"
 }
